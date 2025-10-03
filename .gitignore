@@ -47,3 +47,6 @@ package-lock.json
 
 AGENTS.md
 .roo
+
+# test envs
+.env.*.test
